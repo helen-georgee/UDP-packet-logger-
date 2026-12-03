@@ -1,0 +1,2 @@
+# This project uses only the Python 3 standard library (socket, threading, tkinter, csv, json, unittest).
+# No third-party pip packages are required to run the server, GUI, sender, or test suite.
