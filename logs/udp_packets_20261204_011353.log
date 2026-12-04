@@ -1,0 +1,7 @@
+# UDP Packet Logger Session started at 2026-12-04T01:13:53.199697
+[#0001] 2026-12-04 01:15:11.061 | from 127.0.0.1:63847 | 17 bytes | ACK=Sent | data=Hello UDP Server!
+[#0002] 2026-12-04 01:15:38.224 | from 127.0.0.1:63848 | 24 bytes | ACK=Sent | data=Hello UDP Packet Logger!
+[#0003] 2026-12-04 01:15:38.255 | from 127.0.0.1:63849 | 39 bytes | ACK=Sent | data=Sensor#1 temperature=23.5C humidity=48%
+[#0004] 2026-12-04 01:15:38.256 | from 127.0.0.1:63850 | 54 bytes | ACK=Sent | data={"event":"heartbeat","device":"node-01","status":"ok"}
+[#0005] 2026-12-04 01:15:38.256 | from 127.0.0.1:63851 | 32 bytes | ACK=Sent | data=Alert: motion detected in zone B
+[#0006] 2026-12-04 01:15:38.257 | from 127.0.0.1:63852 | 31 bytes | ACK=Sent | data=UTF-8 check: Café / 20°C / OK

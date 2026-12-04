@@ -1,0 +1,10 @@
+{
+  "host": "127.0.0.1",
+  "port": 9999,
+  "buffer_size": 4096,
+  "ack_enabled": true,
+  "ack_message": "ACK #{seq} ({bytes} bytes received)",
+  "log_dir": "logs",
+  "log_format": "all",
+  "session_name": "udp_packets"
+}

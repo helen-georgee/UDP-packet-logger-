@@ -1,0 +1,5 @@
+Hello UDP Packet Logger!
+Sensor#1 temperature=23.5C humidity=48%
+{"event":"heartbeat","device":"node-01","status":"ok"}
+Alert: motion detected in zone B
+UTF-8 check: Café / 20°C / OK
